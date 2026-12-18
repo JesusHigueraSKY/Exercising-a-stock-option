@@ -1,0 +1,5 @@
+"method","value_95ci"
+"European (hold to expiry)","41.93 [40.81, 43.05]"
+"Textbook policy (Sec. 6.8)","43.72 [43.20, 44.24]"
+"Longstaff-Schwartz","43.87 [43.25, 44.48]"
+"Perfect foresight (upper bound)","109.29 [107.81, 110.76]"
