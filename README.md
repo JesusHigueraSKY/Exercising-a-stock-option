@@ -13,8 +13,6 @@ asks a follow-up question: how good is the textbook exercise rule, compared with
 - At σ = 0.30, the original case, the growth rate α is almost zero, early exercise barely matters and
   the textbook rule cannot be beaten significantly.
 
-![Option value vs. volatility](figures/volatility_sensitivity.png)
-
 ## The problem
 - Stock price follows a lognormal random walk: $S_n = S_0 \, e^{X_1 + \dots + X_n}$ with $X_i \sim N(\mu, \sigma^2)$,
   $\mu = -0.05$, $\sigma = 0.30$ (daily), $S_0 = K = 100$, $N = 20$ days. Exercising pays $S - K$.
@@ -48,8 +46,6 @@ Paired difference, Longstaff–Schwartz minus textbook: 0.15 [−0.20, 0.49], no
 σ√N ≈ 1.34 over 20 days, and the payoff is asymmetric: losses stop at zero while gains are unbounded.
 Only 27.9% of paths end with a positive payoff, but when they do it averages 156.5.
 
-![Convergence](figures/convergence.png)
-
 ## Run it
 Requires R (base R only, no packages).
 ```bash
@@ -69,7 +65,3 @@ Rscript run_analysis.R      # all numbers and figures, about 30 seconds
 - No discounting or option premium, as in the original exercise.
 - Longstaff–Schwartz uses a small basis (log-moneyness, its square and the textbook's best waiting value).
   With σ = 0.30 the payoff has very heavy tails, which makes the regression noisy.
-
-## Team
-Original homework with Josué Martínez and Ximena González (Tecnológico de Monterrey, Nov 2026).
-Longstaff–Schwartz comparison and sensitivity analysis added afterwards.
